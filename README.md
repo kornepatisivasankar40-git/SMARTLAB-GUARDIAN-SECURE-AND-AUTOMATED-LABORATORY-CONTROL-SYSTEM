@@ -1,5 +1,5 @@
 # SMARTLAB-GUARDIAN-SECURE-AND-AUTOMATED-LABORATORY-CONTROL-SYSTEM
-Project Overview
+### Project Overview ###
 SmartLab Guardian is an embedded laboratory control system built around the LPC2148 microcontroller. It combines keypad-based password authentication, RTC-based operating schedules, infrared remote control, equipment status indication, and interrupt-driven emergency handling.
 Objective
 The objective is to provide: - Authorized access to laboratory resources. - Time-based equipment operation using a Real-Time Clock (RTC). - Supervisory control through a standard TV remote and IR receiver. - Real-time safety monitoring. - Emergency shutdown using an external interrupt. - RTC date and time configuration using a separate switch.
