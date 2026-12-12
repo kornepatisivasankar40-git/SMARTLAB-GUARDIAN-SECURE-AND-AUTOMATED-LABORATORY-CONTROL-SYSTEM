@@ -14,7 +14,8 @@ TV remote                           Provides remote supervisory control.
 Emergency switch                    Triggers the emergency shutdown function.
 RTC edit switch                     Allows an administrator to enter RTC editing mode.
 LEDs (LED1 and LED2)                Provide visual status indication.
-### Buzzer ###                            Provides an audible warning during an emergency.
+### Buzzer ###
+Provides an audible warning during an emergency.
 ### Software Requirements ###
 Embedded C
 Keil C Compiler
@@ -29,7 +30,7 @@ The LCD displays system information, while LEDs indicate device status.
 If the emergency switch is activated, the emergency interrupt stops laboratory equipment, activates warning indications, and displays an emergency notification.
 The RTC edit switch activates the RTC editing function so an administrator can update the date and time.
 ### Functional Blocks ###
-Inputs
+### Inputs ###
 Keypad
 Emergency switch
 RTC edit switch
@@ -37,20 +38,20 @@ IR receiver with TV remote
 Controller and Timekeeping
 LPC2148 microcontroller
 RTC
-Outputs
+### Outputs ###
 LCD
 Device 1 (LED1)
 Device 2 (LED2)
 Buzzer
 ### Project Workflow Summary ###
 The LPC2148 continuously handles authentication requests, operating schedules, remote-control commands, and safety conditions. The RTC supports time-based operation. Password authentication helps prevent unauthorized use, while the remote provides supervisory control. External interrupts support emergency shutdown and RTC editing.
-Expected Benefits
+### Expected Benefits ###
 Helps prevent unauthorized equipment usage.
 Supports scheduled laboratory operation.
 Provides convenient remote control.
 Gives visual and audible safety alerts.
 Helps reduce unnecessary energy consumption.
-Notes
+### Notes ###
 The project description identifies the LPC2148 as the central controller.
 The hardware list in the project document includes LPC2148, LCD, keypad, LEDs, TSOP1738, TV remote, buzzer, and switches.
 The project document does not provide detailed pin connections, circuit values, source code, or a complete build procedure. Add those details separately if they are available.
