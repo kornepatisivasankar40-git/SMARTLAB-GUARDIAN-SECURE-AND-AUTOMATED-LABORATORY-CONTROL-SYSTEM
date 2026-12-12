@@ -14,12 +14,12 @@ TV remote                           Provides remote supervisory control.
 Emergency switch                    Triggers the emergency shutdown function.
 RTC edit switch                     Allows an administrator to enter RTC editing mode.
 LEDs (LED1 and LED2)                Provide visual status indication.
-Buzzer                              Provides an audible warning during an emergency.
-Software Requirements
+### Buzzer ###                            Provides an audible warning during an emergency.
+### Software Requirements ###
 Embedded C
 Keil C Compiler
 Flash Magic
-System Operation
+### System Operation ###
 The user enters a password through the keypad.
 The system authenticates the user.
 After successful authentication, the LPC2148 checks the current time using the RTC against the authorized laboratory operating hours.
