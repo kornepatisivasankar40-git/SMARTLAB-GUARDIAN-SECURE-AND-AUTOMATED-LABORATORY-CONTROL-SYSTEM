@@ -1,9 +1,9 @@
 # SMARTLAB-GUARDIAN-SECURE-AND-AUTOMATED-LABORATORY-CONTROL-SYSTEM
 ### Project Overview ###
 SmartLab Guardian is an embedded laboratory control system built around the LPC2148 microcontroller. It combines keypad-based password authentication, RTC-based operating schedules, infrared remote control, equipment status indication, and interrupt-driven emergency handling.
-###Objective###
+### Objective ###
 The objective is to provide: - Authorized access to laboratory resources. - Time-based equipment operation using a Real-Time Clock (RTC). - Supervisory control through a standard TV remote and IR receiver. - Real-time safety monitoring. - Emergency shutdown using an external interrupt. - RTC date and time configuration using a separate switch.
-Main Hardware Components
+### Main Hardware Components ###
 Component                           Purpose
 LPC2148 microcontroller             Main control unit; processes inputs and controls outputs.
 Keypad                              Used for password entry and user authentication.
@@ -28,7 +28,7 @@ The LPC2148 controls the laboratory devices and lighting according to the accept
 The LCD displays system information, while LEDs indicate device status.
 If the emergency switch is activated, the emergency interrupt stops laboratory equipment, activates warning indications, and displays an emergency notification.
 The RTC edit switch activates the RTC editing function so an administrator can update the date and time.
-Functional Blocks
+### Functional Blocks ###
 Inputs
 Keypad
 Emergency switch
@@ -42,7 +42,7 @@ LCD
 Device 1 (LED1)
 Device 2 (LED2)
 Buzzer
-Project Workflow Summary
+### Project Workflow Summary ###
 The LPC2148 continuously handles authentication requests, operating schedules, remote-control commands, and safety conditions. The RTC supports time-based operation. Password authentication helps prevent unauthorized use, while the remote provides supervisory control. External interrupts support emergency shutdown and RTC editing.
 Expected Benefits
 Helps prevent unauthorized equipment usage.
